@@ -1,1 +1,39 @@
 
+# Trabalho de Engenharia de Software - Levantamento de Requisitos
+
+## Situação 1 - O checkout simples
+
+Se o cliente só disse "um checkout simples", o time não pode sair construindo do jeito que acha melhor. Isso é bem perigoso, porque simples pra uma pessoa pode significar comprar em 1 clique, e pra outra pode significar preencher um formulário completo com endereço, pagamento e tudo mais.
+
+O certo aqui seria o time conversar com o cliente antes de programar qualquer coisa, pra entender exatamente o que ele espera. Sem essa conversa, o time só ia estar chutando e podia acabar entregando algo bem diferente do que o cliente queria.
+
+## Situação 2 - Casa sem projeto
+
+Construir um sistema sem levantar requisitos é igual construir uma casa sem projeto. Alguns problemas que podem acontecer:
+
+- O sistema pode ficar faltando funções importantes.
+- Pode dar muito retrabalho, porque vai precisar refazer partes já prontas.
+- Pode gastar mais tempo e mais dinheiro do que o planejado.
+- O cliente pode ficar insatisfeito no final, porque não era isso que ele queria.
+
+## Reflexão
+
+**1. Já usei ou já vi um app que não fazia o que eu esperava. O que pode ter dado errado?**
+
+Acho que na maioria das vezes o problema é falta de comunicação entre quem pediu o app e quem construiu. Talvez o time nem tenha perguntado direito o que o cliente queria, ou entendeu errado algum pedido. Também pode ser que ninguém testou o app direito antes de lançar.
+
+**2. Por que é mais barato corrigir um erro de requisito no começo do que perto da entrega?**
+
+Porque no começo do projeto quase nada foi feito ainda, então é só ajustar a ideia. Já perto do final, o sistema já está quase todo pronto, então corrigir um erro de requisito pode significar refazer várias partes do código, o que gasta muito mais tempo e trabalho.
+
+## Exercício - Planejando uma viagem
+
+| Requisito | Descrição | Tipo |
+|---|---|---|
+| 1 | O sistema deve permitir escolher o destino da viagem | Funcional |
+| 2 | O sistema deve calcular o valor total da viagem | Funcional |
+| 3 | O sistema deve carregar as informações em até 3 segundos | Não Funcional |
+
+## Conclusão
+
+Fazer esse trabalho me ajudou a entender que levantar requisitos é uma parte muito importante antes de começar a construir qualquer sistema. Sem isso, o time corre o risco de gastar tempo fazendo algo que não é o que o cliente realmente precisa.
